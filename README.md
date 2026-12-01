@@ -82,10 +82,11 @@ provide the necessary power for its components. A power-saving mode will also be
 SILAH - Cost Estimation
 The estimated cost is based on an initial deployment for 1,000 Umrah pilgrims within a defined coverage area.
 
-1. Implementation Costs (CAPEX)<img width="752" height="577" alt="Image 02-12-2026 at 1 58 AM" src="https://github.com/user-attachments/assets/3425c9fa-adb1-4387-affb-0c15f9c01db2" />
+1. Implementation Costs (CAPEX)
+<img width="752" height="577" alt="Image 02-12-2026 at 1 58 AM" src="https://github.com/user-attachments/assets/3425c9fa-adb1-4387-affb-0c15f9c01db2" />
 
 
-2. Annual Operational Costs (OPEX)
+4. Annual Operational Costs (OPEX)
 <img width="750" height="294" alt="Image 02-12-2026 at 2 03 AM" src="https://github.com/user-attachments/assets/75eed0a7-d361-43e5-af87-ee6c0f9035f5" />
 
 
@@ -95,7 +96,7 @@ The estimated cost is based on an initial deployment for 1,000 Umrah pilgrims wi
 
 
 
-4. Cost Efficiency and Scalability
+5. Cost Efficiency and Scalability
 - Reusable wristbands reduce the cost per pilgrim over time.
 - Bulk manufacturing reduces hardware costs.
 - Shared infrastructure supports multiple groups.
